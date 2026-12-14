@@ -1,0 +1,14 @@
+.venv/
+.git/
+.github/
+__pycache__/
+.pytest_cache/
+.qodo/
+.vscode/
+.env
+.env.*
+*.pyc
+*.log
+*.db
+*.sqlite3
+.DS_Store
